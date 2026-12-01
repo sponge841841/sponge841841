@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [NAYUTA MAPとは？引っ越し前に地価・災害リスク・周辺環境を調べる方法](https://chicchi.work/articles/2026-11-29-nayuta-map-home-search-guide/)
-- [unkernelとは？LinuxをWebAssemblyでブラウザ内実行する仕組みと仮想マシンとの違い](https://chicchi.work/articles/2026-11-28-unkernel-linux-webassembly/)
-- [シンプルスマホ8は何が違う？家族で使いやすいスマホを選ぶ方法](https://chicchi.work/articles/2026-11-28-simple-sumaho8-beginners-guide/)
+- [学校の宿題に生成AIは使える？親子で確認したいルールと使い方](https://chicchi.work/articles/2026-12-01-school-generative-ai-guide/)
+- [MistralのClipstralとは？画像・動画・多言語をつなぐ埋め込みAIの仕組み](https://chicchi.work/articles/2026-12-01-mistral-clipstral-multimodal-embed/)
+- [Digroundの使い方は？旅行の写真を地図に残すタイムカプセル入門](https://chicchi.work/articles/2026-12-01-diground-time-capsule-guide/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
