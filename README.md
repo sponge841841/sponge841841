@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
+- [Androidの詐欺検知が日本へ。迷惑SMSを見分ける設定と注意点](https://chicchi.work/articles/2026-12-02-android-scam-detection-japan/)
+- [Amazon Ergoとは？1\.1兆パラメータMoEモデルの仕組み](https://chicchi.work/articles/2026-12-02-amazon-ergo-moe-model/)
 - [学校の宿題に生成AIは使える？親子で確認したいルールと使い方](https://chicchi.work/articles/2026-12-01-school-generative-ai-guide/)
-- [MistralのClipstralとは？画像・動画・多言語をつなぐ埋め込みAIの仕組み](https://chicchi.work/articles/2026-12-01-mistral-clipstral-multimodal-embed/)
-- [Digroundの使い方は？旅行の写真を地図に残すタイムカプセル入門](https://chicchi.work/articles/2026-12-01-diground-time-capsule-guide/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
