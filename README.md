@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
+- [YouTubeのAI楽曲は収益化できる？完全AI楽曲と収益分配の違い](https://chicchi.work/articles/2026-12-06-youtube-ai-music-payout-guide/)
 - [Qwen4-35B-A3Bの仕組み：MoEとハイブリッドAttention](https://chicchi.work/articles/2026-12-04-qwen4-35b-a3b-hybrid-attention/)
 - [109シネマズのチケット販売停止：購入済み・これから予約する人の確認点](https://chicchi.work/articles/2026-12-04-109cinemas-ticket-stop-guide/)
-- [Androidの詐欺検知が日本へ。迷惑SMSを見分ける設定と注意点](https://chicchi.work/articles/2026-12-02-android-scam-detection-japan/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
