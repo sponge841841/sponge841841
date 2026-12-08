@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [ダイソー店舗取り寄せで情報漏えい：対象者と不審な連絡への対応](https://chicchi.work/articles/2026-12-07-daiso-data-leak-guide/)
-- [暗号の弱点をAIが発見？OpenAI・Anthropicの発表を解説](https://chicchi.work/articles/2026-12-07-ai-cryptography-explained/)
-- [YouTubeのAI楽曲は収益化できる？完全AI楽曲と収益分配の違い](https://chicchi.work/articles/2026-12-06-youtube-ai-music-payout-guide/)
+- [TeamViewerの重大な脆弱性、まず確認したい更新手順](https://chicchi.work/articles/2026-12-08-teamviewer-critical-update-guide/)
+- [LINEのグループでAIに相談する前に知っておきたいこと](https://chicchi.work/articles/2026-12-08-line-agent-i-shared-chat-guide/)
+- [Googleフォトの2026年振り返りが見つからない？編集・共有前の確認点](https://chicchi.work/articles/2026-12-08-google-photos-recap-guide/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
