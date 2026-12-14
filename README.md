@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [TeamViewerの重大な脆弱性、まず確認したい更新手順](https://chicchi.work/articles/2026-12-08-teamviewer-critical-update-guide/)
-- [LINEのグループでAIに相談する前に知っておきたいこと](https://chicchi.work/articles/2026-12-08-line-agent-i-shared-chat-guide/)
-- [Googleフォトの2026年振り返りが見つからない？編集・共有前の確認点](https://chicchi.work/articles/2026-12-08-google-photos-recap-guide/)
+- [OpenAIのABC予想論文とLean検証の現在地](https://chicchi.work/articles/2026-12-13-openai-abc-conjecture-lean/)
+- [GPT-6\.3 Astraの仕組み：音声・動画理解とPersistent mode](https://chicchi.work/articles/2026-12-12-gpt63-astra-audio-video/)
+- [GitLabの隠しAIコンテキストとは？プロンプト注入との違い](https://chicchi.work/articles/2026-12-11-gitlab-hidden-ai-context/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
