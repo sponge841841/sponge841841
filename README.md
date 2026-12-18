@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
+- [ChatGPTでPayPayクーポンを獲得するには？連携方法と利用前の確認点](https://chicchi.work/articles/2026-12-18-paypay-chatgpt-coupons/)
+- [LINEのAgent i\+は月額480円 無料版との違いと登録・解約の確認点](https://chicchi.work/articles/2026-12-18-line-agent-i-plus-plan/)
 - [iPhoneとAndroid間でeSIMを転送するには？ソフトバンクの対応機種と機種変更の注意点](https://chicchi.work/articles/2026-12-17-softbank-esim-transfer/)
-- [AmazonでVポイントを使うには？連携手順と対象商品・還元条件をやさしく解説](https://chicchi.work/articles/2026-12-17-amazon-vpoint-guide/)
-- [tenki\.jpに月額480円の新プラン 無料版との違いと14日間の体験条件](https://chicchi.work/articles/2026-12-16-tenkijp-premium/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
