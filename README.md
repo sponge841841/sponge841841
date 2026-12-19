@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
+- [メルカリの情報流出の可能性とは？対象の確認方法と不審な連絡への対処](https://chicchi.work/articles/2026-12-19-mercari-data-check/)
+- [ChatGPTで映像や画面を見せながら話すには？対応プランと使い方](https://chicchi.work/articles/2026-12-19-chatgpt-live-video-guide/)
 - [ChatGPTでPayPayクーポンを獲得するには？連携方法と利用前の確認点](https://chicchi.work/articles/2026-12-18-paypay-chatgpt-coupons/)
-- [LINEのAgent i\+は月額480円 無料版との違いと登録・解約の確認点](https://chicchi.work/articles/2026-12-18-line-agent-i-plus-plan/)
-- [iPhoneとAndroid間でeSIMを転送するには？ソフトバンクの対応機種と機種変更の注意点](https://chicchi.work/articles/2026-12-17-softbank-esim-transfer/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
