@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
+- [Gemini Notebookで資料を漫画にするには？作成・修正の手順と注意点](https://chicchi.work/articles/2026-12-20-gemini-notebook-comics/)
+- [Chromebookの更新はできてる？ChromeOSの安全確認と更新期限の調べ方](https://chicchi.work/articles/2026-12-20-chromebook-security-update/)
 - [メルカリの情報流出の可能性とは？対象の確認方法と不審な連絡への対処](https://chicchi.work/articles/2026-12-19-mercari-data-check/)
-- [ChatGPTで映像や画面を見せながら話すには？対応プランと使い方](https://chicchi.work/articles/2026-12-19-chatgpt-live-video-guide/)
-- [ChatGPTでPayPayクーポンを獲得するには？連携方法と利用前の確認点](https://chicchi.work/articles/2026-12-18-paypay-chatgpt-coupons/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
