@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [25歳以下の地下鉄タッチ決済はどう還元？三井住友カードの条件と乗り方](https://chicchi.work/articles/2026-12-22-smcc-subway-u25-touch/)
-- [セブンのPayPayジャンボは700円から？対象の支払いとポイントの確認方法](https://chicchi.work/articles/2026-12-22-seven-eleven-paypay-jumbo/)
-- [JRE MALLの情報漏えいで何を確認する？注文情報と不審な連絡への対処](https://chicchi.work/articles/2026-12-22-jre-mall-order-security/)
+- [PayPayの推奨iOSが18以上に｜iPhoneで確認・更新する手順](https://chicchi.work/articles/2026-12-23-paypay-ios18-guide/)
+- [メルカリをAIに頼める？Museでできる検索・出品と注意点](https://chicchi.work/articles/2026-12-23-mercari-muse-listing/)
+- [はてなブログの不正アクセス第二報｜確認したい設定と不審なメールへの対処](https://chicchi.work/articles/2026-12-23-hatena-account-security/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
