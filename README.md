@@ -73,7 +73,7 @@ Java・AWS・データ設計・開発運用を中心に、実装上の注意点�
 <!-- SELECTED-ARTICLES:START -->
 - [ワイモバイルでPayPay月1回でもギガ増量？対象条件と受け取り方](https://chicchi.work/articles/2026-12-24-ymobile-paypay-data/)
 - [Yahoo\!ショッピングの「お買い物ハイライト」とは？確認できる内容と注意点](https://chicchi.work/articles/2026-12-24-yahoo-shopping-highlight/)
-- [品薄の商品はどこで買える？「かえるトコ」の使い方と注意点](https://chicchi.work/articles/2026-12-24-kaerutoko-store-map/)
+- [RustでCUDAを超える？VectorWareのGPU実行とSmith–Watermanの比較](https://chicchi.work/articles/2026-12-24-rust-gpu-cuda/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
