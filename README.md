@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [ソニーの採用応募情報の漏えいで何を確認する？対象期間と連絡への対応](https://chicchi.work/articles/2026-12-30-sony-recruitment-data/)
-- [小学館IDの不正アクセスで何を確認する？約228万人の意味と偽メールへの対処](https://chicchi.work/articles/2026-12-30-shogakukan-id-security/)
-- [Marlinの仕組み：ループ型LLMのKVメモリと中間状態の再利用](https://chicchi.work/articles/2026-12-30-marlin-looped-llm-kv-memory/)
+- [WebARENA SuiteX・SuiteSの停止で何を確認する？メールとパスワードの対応](https://chicchi.work/articles/2026-12-31-webarena-service-outage-guide/)
+- [ポケトークは通信なしで翻訳できる？Z・X・Catchの違いと選び方](https://chicchi.work/articles/2026-12-31-pocketalk-offline-guide/)
+- [Codex CloudのiPhoneアプリプレビューは何が違う？Mac・Xcodeとの比較](https://chicchi.work/articles/2026-12-31-codex-cloud-iphone-preview/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
