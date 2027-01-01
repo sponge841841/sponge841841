@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [WebARENA SuiteX・SuiteSの停止で何を確認する？メールとパスワードの対応](https://chicchi.work/articles/2026-12-31-webarena-service-outage-guide/)
-- [ポケトークは通信なしで翻訳できる？Z・X・Catchの違いと選び方](https://chicchi.work/articles/2026-12-31-pocketalk-offline-guide/)
-- [Codex CloudのiPhoneアプリプレビューは何が違う？Mac・Xcodeとの比較](https://chicchi.work/articles/2026-12-31-codex-cloud-iphone-preview/)
+- [TobeSIMの旅行用eSIMはどう使う？無料1GBと返金の条件、設定前の確認点](https://chicchi.work/articles/2027-01-01-tobesim-travel-esim-guide/)
+- [River-1-Baseの仕組み：2\.66兆パラメータとMoE・Engramの関係](https://chicchi.work/articles/2027-01-01-river-1-base-moe-engram/)
+- [プエンテの不正アクセス報告とは？対象サービスと不審メールへの対処](https://chicchi.work/articles/2027-01-01-puente-account-security/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
