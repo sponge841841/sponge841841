@@ -71,9 +71,9 @@ Java / Spring Bootを中心に、API設計・非同期処理・バックエン�
 Java・AWS・データ設計・開発運用を中心に、実装上の注意点や設計の考え方をまとめています。
 
 <!-- SELECTED-ARTICLES:START -->
-- [TobeSIMの旅行用eSIMはどう使う？無料1GBと返金の条件、設定前の確認点](https://chicchi.work/articles/2027-01-01-tobesim-travel-esim-guide/)
-- [River-1-Baseの仕組み：2\.66兆パラメータとMoE・Engramの関係](https://chicchi.work/articles/2027-01-01-river-1-base-moe-engram/)
-- [プエンテの不正アクセス報告とは？対象サービスと不審メールへの対処](https://chicchi.work/articles/2027-01-01-puente-account-security/)
+- [NIARIMとは？手描きアニメの自動塗りと無料版・有料版の違い](https://chicchi.work/articles/2027-01-02-niarim-animation/)
+- [生成AIで作った無料恋愛ゲームとは？Mogicのブラウザ版の遊び方と注意点](https://chicchi.work/articles/2027-01-02-mogic-browser-game/)
+- [GビズIDとは？補助金申請に使うアカウントの種類と準備](https://chicchi.work/articles/2027-01-02-gbiz-id-guide/)
 <!-- SELECTED-ARTICLES:END -->
 
 [記事一覧を見る](https://chicchi.work/articles/)
